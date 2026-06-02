@@ -1,0 +1,24 @@
+{
+  "name": "ig-password-reset-automation",
+  "version": "2.0.0",
+  "description": "Instagram password reset automation tool with GMX/T-Online IMAP support",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --inspect main.js",
+    "config1": "set CONFIG=config1 && node main.js",
+    "config2": "set CONFIG=config2 && node main.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "imap": "^0.8.19",
+    "mailparser": "^3.6.5",
+    "puppeteer": "^21.6.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
